@@ -1,0 +1,4 @@
+/daemon/target/
+.DS_Store
+xcuserdata/
+*.xcworkspace/xcuserdata/
